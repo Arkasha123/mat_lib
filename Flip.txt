@@ -1,1 +1,2 @@
-Hello, world! Conflict text
+Hello, Friends
+Hello, world
